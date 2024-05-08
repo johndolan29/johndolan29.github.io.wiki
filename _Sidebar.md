@@ -5,6 +5,7 @@
 # **Inventory Optimisation Wiki**
 
 ## How the model works:
+[How the model works](https://github.com/johndolan29/johndolan29.github.io/wiki/How-the-model-works)
 
 ## Data sources:
 
