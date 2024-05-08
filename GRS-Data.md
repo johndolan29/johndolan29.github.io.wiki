@@ -1,8 +1,3 @@
-**Overview***
-<Insert overview, what data does this table hold, where does it come from, how big is it, is it time series or static, how frequently is it updated, etc.>
-
-### Contents
-
 #### Overview
 - **Description**: Brief explanation of what the data source contains.
 - **Purpose**: Why this data is crucial for the project.
