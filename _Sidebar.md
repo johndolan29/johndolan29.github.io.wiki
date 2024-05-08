@@ -1,4 +1,4 @@
-![my Company Logo Alt text](https://cdn.pixabay.com/photo/2017/03/16/21/18/logo-2150297_1280.png)\n\n%s
+![my Company Logo Alt text](https://upload.wikimedia.org/wikipedia/en/thumb/9/91/Asda_logo.svg/320px-Asda_logo.svg.png)
 
 # **Wiki**
 
