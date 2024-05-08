@@ -15,7 +15,7 @@
 ## Synthetic Control
 
 ## Questions:
-- [Test Page](kbdfsd)
+- [Questions Page](kbdfsd)
 
 ## Templates
 - [Data Sources Template](https://github.com/johndolan29/johndolan29.github.io/wiki/GRS-Data)
